@@ -42,7 +42,7 @@ https://github.com/aysha-nitha/data-analysis-portfolio
 
 Results are visualized in the Tableau dashboard linked below.
 
-https://public.tableau.com/app/profile/aysha.nitha/vizzes
+https://public.tableau.com/views/Electronics_Sales_Performance_Dashboard/Dashboard1
 
 ![Electronics_Sales_Dashboard](Electronics_Sales_Dashboard.png)
 
@@ -52,7 +52,7 @@ https://public.tableau.com/app/profile/aysha.nitha/vizzes
 * Electronics is the top-performing category in both sales and profit.
 * Sales peaked in 2023, followed by a slight decline in 2024, while overall profit margin stands at 17.29%.
 * Monthly trends show a peak around May with relatively stable performance throughout the year.
-* Cameras are the top-selling product category.
+* Cameras are the top-selling product.
 
 ## Conclusion
 
