@@ -20,7 +20,7 @@ This project analyzes fictitious sales data for electronic products to identify 
 
 ## Dataset
 
-* Sales transactions dataset (approx. 17K+ records)
+* Sales transactions dataset (3500 records)
 * Includes: Order Date, Region, Category, Product Name, Sales, Profit, Quantity
 
 ## SQL Analysis Highlights
